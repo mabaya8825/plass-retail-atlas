@@ -1,23 +1,44 @@
 ﻿brand_key,brand,category,record_count,mapped_count,with_hours,countries,data_file
-Q1141226,DQ Grill & Chill,fast_food,5813,5812,393,BS; CA; MX; QA; TH; US,brands/Q1141226.csv
-Q866991,ダイソー,variety_store,4164,4164,4164,CA; JP; US,brands/Q866991.csv
-Q925132,Dia,supermarket,3532,3532,3525,AR; BR; ES,brands/Q925132.csv
-Q1143589,Culver's,fast_food,1116,1116,1116,US,brands/Q1143589.csv
-Q48784350,Clarel,chemist,819,819,819,ES,brands/Q48784350.csv
-Q1184173,Delhaize,supermarket,803,798,803,BE; LU,brands/Q1184173.csv
-Q137916752,THREEPPY,variety_store,627,627,627,JP,brands/Q137916752.csv
-Q1143685,Cumberland Farms,convenience,586,581,0,US,brands/Q1143685.csv
-Q1183818,Del Taco,fast_food,557,557,557,US,brands/Q1183818.csv
-Q509349,Decathlon,sports,547,547,502,AU; DE; FR; GB; MC; SG; TW,brands/Q509349.csv
-Q2439098,Darty,electrical,456,456,456,FR; MC,brands/Q2439098.csv
-Q108292298,Dave's Hot Chicken,fast_food,448,448,448,US,brands/Q108292298.csv
-Q11320661,デニーズ,restaurant,312,312,312,JP,brands/Q11320661.csv
-Q137916628,Standard Products,variety_store,267,267,267,JP,brands/Q137916628.csv
-Q62563772,Day Lewis Pharmacy,pharmacy,228,228,228,GB,brands/Q62563772.csv
-Q109598687,ダイワサイクル,bicycle,171,170,170,JP,brands/Q109598687.csv
-Q17502722,Dirk,supermarket,137,137,134,NL,brands/Q17502722.csv
-Q119134832,D'Oro,cafe,90,88,0,TH,brands/Q119134832.csv
-Q140867853,Dispensa Emilia,restaurant,61,61,56,IT; RU; VA,brands/Q140867853.csv
-Q5235753,David Jones,department_store,38,38,0,AU; NZ,brands/Q5235753.csv
-Q3019129,DavidsTea,tea,25,25,25,CA,brands/Q3019129.csv
-b_f6fd2b256a38349cf5ff,CouCou,variety_store,3,3,3,JP,brands/b_f6fd2b256a38349cf5ff.csv
+Q177054,Burger King,fast_food,10047,9907,7197,BD; BE; BO; BR; BS; CN; CO; CY; CZ; DK; DO; EE; EG; ES; FI; FJ; FR; GH; GT; HN; HR; HU; IL; IN; IT; JP; KR; LT; LU; LV; MA; MN; MT; MX; MY; NC; NO; PH; PR; PT; PY; QA; RO; RU; SA; SE; SG; TH; TR; TW; US; UY; VN,brands/Q177054.json.gz
+Q41171672,Aldi Süd,supermarket,7221,7088,7221,AU; CN; DE; GB; HU; IE; IT; US,brands/Q41171672.json.gz
+Q1141226,DQ Grill & Chill,fast_food,5813,5812,393,BS; CA; MX; QA; TH; US,brands/Q1141226.json.gz
+Q41171373,Aldi Nord,supermarket,5695,5695,5611,BE; DE; ES; FR; LU; NL; PL; PT,brands/Q41171373.json.gz
+Q866991,Daiso (ダイソー),variety_store,4164,4164,4164,CA; JP; US,brands/Q866991.json.gz
+Q925132,Dia,supermarket,3532,3532,3525,AR; BR; ES,brands/Q925132.json.gz
+Q2940190,Carrefour Express,convenience,3402,2937,1991,AR; BE; BR; ES; IT; PL; RO,brands/Q2940190.json.gz
+Q533415,Best Buy,electronics,1152,1152,1098,CA; PR; US,brands/Q533415.json.gz
+Q2689639,Carrefour Market,supermarket,1116,1040,930,AR; BE; ES; IT; PL; RO,brands/Q2689639.json.gz
+Q1143589,Culver's,fast_food,1116,1116,1116,US,brands/Q1143589.json.gz
+Q715583,Costco,fuel,952,952,952,AU; CA; ES; FR; GB; IS; JP; KR; MX; NZ; SE; TW; US,brands/Q715583.json.gz
+Q217599,Carrefour,supermarket,852,738,348,AR; BE; BR; ES; IT; PL; RO,brands/Q217599.json.gz
+Q48784350,Clarel,chemist,819,819,819,ES,brands/Q48784350.json.gz
+Q1184173,Delhaize,supermarket,803,798,803,BE; LU,brands/Q1184173.json.gz
+Q137916752,THREEPPY,variety_store,627,627,627,JP,brands/Q137916752.json.gz
+Q1143685,Cumberland Farms,convenience,586,581,0,US,brands/Q1143685.json.gz
+Q131838275,7 Brew,coffee,561,0,10,US,brands/Q131838275.json.gz
+Q1183818,Del Taco,fast_food,557,557,557,US,brands/Q1183818.json.gz
+Q509349,Decathlon,sports,547,547,502,AU; DE; FR; GB; MC; SG; TW,brands/Q509349.json.gz
+Q2439098,Darty,electrical,456,456,456,FR; MC,brands/Q2439098.json.gz
+Q108292298,Dave's Hot Chicken,fast_food,448,448,448,US,brands/Q108292298.json.gz
+Q4997829,Bunnings Warehouse,doityourself,352,351,351,AU; NZ,brands/Q4997829.json.gz
+Q11320661,Denny’s (デニーズ),restaurant,312,312,312,JP,brands/Q11320661.json.gz
+Q136774386,Carrefour Supermarket (Taiwan),supermarket,271,271,271,TW,brands/Q136774386.json.gz
+Q137916628,Standard Products,variety_store,267,267,267,JP,brands/Q137916628.json.gz
+Q111030009,Aldi Suisse,supermarket,235,235,235,CH,brands/Q111030009.json.gz
+Q62563772,Day Lewis Pharmacy,pharmacy,228,228,228,GB,brands/Q62563772.json.gz
+Q116483791,Carrefour Viajes,travel_agency,213,213,0,ES,brands/Q116483791.json.gz
+Q109598687,Daiwa Cycle (ダイワサイクル),bicycle,171,170,170,JP,brands/Q109598687.json.gz
+Q3212934,Best Buy Express,electronics,165,165,165,CA,brands/Q3212934.json.gz
+Q17502722,Dirk,supermarket,137,137,134,NL,brands/Q17502722.json.gz
+Q11751761,Globi,convenience,120,120,120,PL,brands/Q11751761.json.gz
+Q119134832,D'Oro,cafe,90,88,0,TH,brands/Q119134832.json.gz
+b_1143041982d8ab6416b8,Carrefour Posto,fuel,67,67,0,BR,brands/b_1143041982d8ab6416b8.json.gz
+Q4646307,99 Ranch Market,supermarket,64,64,64,US,brands/Q4646307.json.gz
+b_bf88a6ebbba24953c25d,Carrefour Drogaria,pharmacy,63,38,0,BR,brands/b_bf88a6ebbba24953c25d.json.gz
+Q140867853,Dispensa Emilia,restaurant,61,61,56,IT; RU; VA,brands/Q140867853.json.gz
+Q5235753,David Jones,department_store,38,38,0,AU; NZ,brands/Q5235753.json.gz
+Q3019129,DavidsTea,tea,25,25,25,CA,brands/Q3019129.json.gz
+Q17490905,Carrefour Bairro,supermarket,23,23,0,BR,brands/Q17490905.json.gz
+Q2940188,Carrefour Contact,convenience,15,15,15,IT,brands/Q2940188.json.gz
+b_f6fd2b256a38349cf5ff,CouCou,variety_store,3,3,3,JP,brands/b_f6fd2b256a38349cf5ff.json.gz
+Q55221138,Carrefour BIO,supermarket,2,2,0,ES,brands/Q55221138.json.gz
